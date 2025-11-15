@@ -1,0 +1,119 @@
+/* Main container */
+.page-container {
+  width: 70%;
+  margin: auto;
+  padding-bottom: 120px;
+  margin-top: 120px; /* Provides space for the 80px fixed header */
+}
+
+/* CONTENT */
+.section {
+  margin-bottom: 70px;
+}
+
+.card {
+  background: #121418;
+  border: 1px solid #1f242c;
+  padding: 28px;
+  border-radius: 12px;
+  margin: 18px 0;
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  border-color: #0a84ff;
+  box-shadow: 0 0 22px rgba(0, 140, 255, 0.25);
+  transform: translateY(-4px);
+}
+
+.code-block {
+  background: #181a1f;
+  padding: 18px;
+  border-radius: 8px;
+  margin-top: 12px;
+  font-family: monospace;
+  white-space: pre-wrap;
+  color: #d5d8df;
+  border: 1px solid #23272f;
+}
+
+.method {
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.method.POST {
+  background: #006cff;
+}
+
+.method.GET {
+  background: #2f8f56;
+}
+
+.rate-row,
+.sdk-row {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.rate-card,
+.sdk-card,
+.support-card {
+  flex: 1;
+  background: #121418;
+  border: 1px solid #1f242c;
+  padding: 30px;
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+
+.rate-card:hover,
+.sdk-card:hover,
+.support-card:hover {
+  border-color: #0a84ff;
+  box-shadow: 0 0 25px rgba(0, 150, 255, 0.25);
+  transform: translateY(-4px);
+}
+
+.rate-number {
+  font-size: 2.2rem;
+  color: white;
+  margin-top: 10px;
+}
+
+.support-links a {
+  color: #4db3ff;
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+.support-links a:hover {
+  color: #7fd0ff;
+}
+
+/* FADE SCROLL ANIMATION */
+.fade {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.8s ease;
+}
+
+.fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 1100px) {
+  .page-container {
+    width: 90%;
+  }
+  .rate-row,
+  .sdk-row {
+    flex-direction: column;
+  }
+}
